@@ -70,6 +70,13 @@ Want to add your project to the ecosystem? See our [demo site README](https://gi
 
 **Documentation:** see [docs/](./docs/) for the GitBook documentation source
 
+## Flow Integration
+
+This repository is Flow's mirror of the upstream [x402-foundation/x402](https://github.com/x402-foundation/x402) spec. Flow is actively building x402 support on Flow EVM (chain ID 747) through:
+
+- **[onflow/x402-flow-facilitator](https://github.com/onflow/x402-flow-facilitator)** — Flow EVM facilitator implementing `/verify`, `/settle`, `/supported` for x402 payments.
+- Native support for the `exact` scheme via EIP-712 `transferWithAuthorization` using Stargate Bridged USDC on Flow EVM.
+
 ## Terms:
 
 - `resource`: Something on the internet. This could be a webpage, file server, RPC service, API, any resource on the internet that accepts HTTP / HTTPS requests.
